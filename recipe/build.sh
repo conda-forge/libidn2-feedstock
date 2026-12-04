@@ -20,7 +20,7 @@ set -o pipefail
 
 make
 if [[ "${CONDA_BUILD_CROSS_COMPILATION:-}" != "1" || "${CROSSCOMPILING_EMULATOR}" != "" ]]; then
-make check
+    make check || (ls ./tests && cat ./tests/*.log && exit 1)
 fi
 make install
 
