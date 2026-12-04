@@ -43,6 +43,7 @@ about:
   license: LGPL-2.0-only
   license_file: COPYING
   summary: Library for internationalized domain names (IDNA2008) support
+  dev_url: https://gitlab.com/libidn/libidn2
 
 extra:
   recipe-maintainers:
