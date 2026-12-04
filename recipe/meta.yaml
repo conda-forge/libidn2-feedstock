@@ -27,7 +27,7 @@ requirements:
     - {{ compiler('c') }}
     - {{ stdlib('c') }}
     - make
-    - pkg-config
+    - pkgconf
     - gettext-tools
   host:
     - libintl-devel  # [not linux]
