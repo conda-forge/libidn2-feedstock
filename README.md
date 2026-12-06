@@ -9,6 +9,8 @@ Package license: LGPL-2.0-only
 
 Summary: Library for internationalized domain names (IDNA2008) support
 
+Development: https://gitlab.com/libidn/libidn2
+
 Current build status
 ====================
 
